@@ -1,0 +1,1328 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><meta name='viewport' content='width=device-width, initial-scale=1'/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integral School - Rational Numbers Practice Test (Class 8)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                enableMenu: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #2C3E50, #4A6491);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-family: 'Times New Roman', serif;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            backdrop-filter: blur(5px);
+        }
+        
+        .header-box h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .header-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #FFEB3B;
+        }
+        
+        .header-box p {
+            font-size: 18px;
+            margin: 5px 0;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 20px;
+            font-size: 17px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .email-contact {
+            background: linear-gradient(to right, #FF512F, #F09819);
+            color: white;
+        }
+        
+        .mobile-contact {
+            background: linear-gradient(to right, #00b09b, #96c93d);
+            color: white;
+        }
+        
+        .student-details {
+            padding: 25px;
+            background-color: #f8f9fa;
+            border-bottom: 2px dashed #ddd;
+        }
+        
+        .input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .input-field {
+            flex: 1;
+            min-width: 280px;
+        }
+        
+        .input-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2C3E50;
+            font-size: 16px;
+        }
+        
+        .input-field input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        
+        .timer-section {
+            padding: 15px 25px;
+            background-color: #e3f2fd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #bbdefb;
+        }
+        
+        .timer {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2C3E50;
+            background-color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            font-family: 'Courier New', monospace;
+            min-width: 140px;
+            text-align: center;
+        }
+        
+        .instructions {
+            padding: 20px 25px;
+            background-color: #f0f7ff;
+            border-bottom: 2px solid #ddd;
+            font-size: 16px;
+        }
+        
+        .instructions h3 {
+            color: #2C3E50;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .instructions ul {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 8px;
+        }
+        
+        .questions-container {
+            padding: 25px;
+        }
+        
+        .question {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .question-text {
+            font-family: 'Times New Roman', serif;
+            font-weight: 600;
+            font-size: 19px;
+            margin-bottom: 15px;
+            color: #2C3E50;
+            line-height: 1.8;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .option {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 16px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+        }
+        
+        .option:hover {
+            background-color: #e3f2fd;
+            border-color: #90caf9;
+        }
+        
+        .option.selected {
+            background-color: #bbdefb;
+            border-color: #2196f3;
+            font-weight: bold;
+        }
+        
+        .submit-section {
+            padding: 25px;
+            text-align: center;
+            background-color: #f8f9fa;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, #2C3E50, #4A6491);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+        }
+
+        .topic-label {
+            display: inline-block;
+            background-color: #e3f2fd;
+            color: #2C3E50;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .result-section, .answer-key, .whatsapp-notification {
+            display: none;
+            padding: 25px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        
+        .result-section { 
+            background-color: #e8f5e9; 
+            border-top: 3px solid #4CAF50;
+        }
+        
+        .answer-key { 
+            background-color: #f5f5f5; 
+            border-top: 3px solid #ddd; 
+        }
+        
+        .whatsapp-notification { 
+            background-color: #25D366; 
+            color: white; 
+            text-align: center; 
+        }
+
+        .key-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 10px;
+        }
+        
+        .key-item {
+            background: white; 
+            padding: 10px; 
+            border-radius: 5px; 
+            text-align: center; 
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .options { grid-template-columns: 1fr; }
+            .key-grid { grid-template-columns: repeat(5, 1fr); }
+        }
+        
+        @media (max-width: 480px) {
+            .key-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>INTEGRAL SCHOOL PAHLAM SB PUR SAHARSA</h1>
+            <div class="header-box">
+                <h2>Class 8 - Mathematics Practice Test</h2>
+                <h3>Chapter: Rational Numbers</h3>
+                <p>• Complete Practice Test with 99 Questions</p>
+                <p>• Based on NCERT and CBSE Curriculum</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item email-contact"><i class="fas fa-envelope"></i> seraj52.sab@gmail.com</div>
+                <div class="contact-item mobile-contact"><i class="fas fa-phone"></i> 9576739852</div>
+            </div>
+        </div>
+        
+        <div class="student-details">
+            <div class="input-group">
+                <div class="input-field">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName">
+                </div>
+                <div class="input-field">
+                    <label>Roll Number</label>
+                    <input type="text" id="rollNumber">
+                </div>
+            </div>
+        </div>
+        
+        <div class="timer-section">
+            <div class="timer-label"><i class="fas fa-clock"></i> Time Remaining:</div>
+            <div class="timer" id="timer">120:00</div>
+        </div>
+        
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> Instructions:</h3>
+            <ul>
+                <li>Total Questions: 99 | Time: 120 minutes (2 hours)</li>
+                <li>All questions are compulsory.</li>
+                <li>Each question carries 1 mark.</li>
+                <li>Click on your answer choice to select it.</li>
+                <li>Click the "Submit Test" button when finished.</li>
+                <li>You can send your result directly to the teacher via WhatsApp.</li>
+            </ul>
+        </div>
+        
+        <div class="questions-container" id="questionsContainer"></div>
+        
+        <div class="submit-section">
+            <button class="submit-btn" id="submitBtn"><i class="fas fa-paper-plane"></i> Submit Test</button>
+        </div>
+
+        <div class="whatsapp-notification" id="whatsappNotification">
+            <i class="fab fa-whatsapp"></i> <span id="whatsappMessage"></span>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <h2 style="text-align:center; color: #2C3E50; margin-bottom: 20px;">Test Result - Rational Numbers</h2>
+            <div id="resultDetails"></div>
+            <div style="font-size: 40px; text-align:center; font-weight:bold; margin: 20px; color: #2C3E50;" id="scoreDisplay"></div>
+            <div id="feedback"></div>
+            <div id="incorrectQuestions" style="margin-top: 20px; padding: 15px; background: #fff3cd; border-radius: 8px; display: none;">
+                <h3 style="color: #856404; margin-bottom: 10px;"><i class="fas fa-exclamation-triangle"></i> Incorrect Questions:</h3>
+                <div id="incorrectList"></div>
+            </div>
+        </div>
+        
+        <div class="answer-key" id="answerKey">
+            <h3 style="text-align:center; margin-bottom:15px; color: #2C3E50;">Answer Key</h3>
+            <div class="key-grid" id="keyGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                topic: "Rational Numbers - Properties",
+                question: "Which of the following is not true?",
+                options: [
+                    "\\(\\frac{2}{3} + \\frac{5}{4} = \\frac{5}{4} + \\frac{2}{3}\\)",
+                    "\\(\\frac{2}{3} - \\frac{5}{4} = \\frac{5}{4} - \\frac{2}{3}\\)",
+                    "\\(\\frac{2}{3} \\times \\frac{5}{4} = \\frac{5}{4} \\times \\frac{2}{3}\\)",
+                    "\\(\\frac{2}{3} \\div \\frac{5}{4} = \\frac{2}{3} \\times \\frac{4}{5}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "Multiplicative inverse of \\(\\frac{0}{1}\\) is:",
+                options: ["1", "-1", "0", "Not defined"],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "Three rational numbers lying between \\(\\frac{-3}{4}\\) and \\(\\frac{1}{2}\\) are:",
+                options: [
+                    "\\(-\\frac{1}{2}, 0, \\frac{3}{4}\\)",
+                    "\\(\\frac{-1}{4}, \\frac{1}{4}, \\frac{3}{4}\\)",
+                    "\\(-\\frac{1}{4}, 0, \\frac{1}{4}\\)",
+                    "\\(\\frac{-5}{4}, 0, \\frac{1}{4}\\)"
+                ],
+                correct: 2
+            },
+            {
+                topic: "Rational Numbers - Product with Reciprocal",
+                question: "The product of a non-zero rational number and its reciprocal is:",
+                options: ["0", "1", "-1", "Not defined"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "If \\(x = \\frac{1}{3}\\) and \\(y = \\frac{6}{7}\\), then \\(xy - \\frac{y}{x} =\\):",
+                options: [
+                    "\\(\\frac{16}{7}\\)",
+                    "\\(-\\frac{16}{7}\\)",
+                    "\\(\\frac{7}{16}\\)",
+                    "\\(-\\frac{7}{16}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "Every rational number has a reciprocal.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Comparison",
+                question: "\\(\\frac{-4}{5}\\) is larger than \\(\\frac{-5}{4}\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "Find \\(\\frac{4}{7} \\times \\frac{14}{3} + \\frac{2}{3}\\).",
+                options: ["2", "3", "4", "5"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Properties",
+                question: "Using appropriate properties, find \\(\\frac{2}{3} \\times \\frac{-5}{7} + \\frac{7}{3} + \\frac{2}{3} \\times \\frac{-2}{7}\\).",
+                options: [
+                    "\\(\\frac{5}{3}\\)",
+                    "\\(\\frac{3}{5}\\)",
+                    "\\(\\frac{7}{3}\\)",
+                    "\\(\\frac{3}{7}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "A number that can be expressed in the form \\(\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are integers and \\(q \\neq 0\\), is:",
+                options: ["Natural number", "Whole number", "Integer", "Rational number"],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "A number of the form \\(\\frac{p}{q}\\) is said to be a rational number if:",
+                options: [
+                    "\\(p\\) and \\(q\\) are integers",
+                    "\\(p\\) and \\(q\\) are integers and \\(q \\neq 0\\)",
+                    "\\(p\\) and \\(q\\) are integers and \\(p \\neq 0\\)",
+                    "\\(p\\) and \\(q\\) are integers and \\(p \\neq 0\\), also \\(q \\neq 0\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Closure Property",
+                question: "The numerical expression \\(\\frac{3}{8} + \\frac{(-5)}{7} = \\frac{-19}{56}\\) shows that:",
+                options: [
+                    "Rational numbers are closed under addition",
+                    "Rational numbers are not closed under addition",
+                    "Rational numbers are closed under multiplication",
+                    "Addition of rational numbers is not commutative"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Closure Property",
+                question: "Which of the following is not true?",
+                options: [
+                    "Rational numbers are closed under addition",
+                    "Rational numbers are closed under subtraction",
+                    "Rational numbers are closed under multiplication",
+                    "Rational numbers are closed under division"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Commutative Property",
+                question: "\\(-\\frac{3}{8} + \\frac{1}{7} = \\frac{1}{7} + \\left(\\frac{-3}{8}\\right)\\) is an example to show that:",
+                options: [
+                    "Addition of rational numbers is commutative",
+                    "Rational numbers are closed under addition",
+                    "Addition of rational numbers is associative",
+                    "Rational numbers are distributive under addition"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Associative Property",
+                question: "Which of the following expressions shows that rational numbers are associative under multiplication?",
+                options: [
+                    "\\(\\frac{2}{3} \\times \\left(\\frac{-6}{7} \\times \\frac{3}{5}\\right) = \\left(\\frac{2}{3} \\times \\frac{-6}{7}\\right) \\times \\frac{3}{5}\\)",
+                    "\\(\\frac{2}{3} \\times \\left(\\frac{-6}{7} \\times \\frac{3}{5}\\right) = \\frac{2}{3} \\times \\left(\\frac{3}{5} \\times \\frac{-6}{7}\\right)\\)",
+                    "\\(\\frac{2}{3} \\times \\left(\\frac{-6}{7} \\times \\frac{3}{5}\\right) = \\left(\\frac{3}{5} \\times \\frac{2}{3}\\right) \\times \\frac{-6}{7}\\)",
+                    "\\(\\left(\\frac{2}{3} \\times \\frac{-6}{7}\\right) \\times \\frac{3}{5} = \\left(\\frac{-6}{7} \\times \\frac{2}{3}\\right) \\times \\frac{3}{5}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Identity Elements",
+                question: "Zero (0) is:",
+                options: [
+                    "The identity for addition of rational numbers",
+                    "The identity for subtraction of rational numbers",
+                    "The identity for multiplication of rational numbers",
+                    "The identity for division of rational numbers"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Identity Elements",
+                question: "One (1) is:",
+                options: [
+                    "The identity for addition of rational numbers",
+                    "The identity for subtraction of rational numbers",
+                    "The identity for multiplication of rational numbers",
+                    "The identity for division of rational numbers"
+                ],
+                correct: 2
+            },
+            {
+                topic: "Rational Numbers - Additive Inverse",
+                question: "The additive inverse of \\(\\frac{-7}{19}\\) is:",
+                options: [
+                    "\\(\\frac{-7}{19}\\)",
+                    "\\(\\frac{7}{19}\\)",
+                    "\\(\\frac{19}{7}\\)",
+                    "\\(\\frac{-19}{7}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "Multiplicative inverse of a negative rational number is:",
+                options: [
+                    "A positive rational number",
+                    "A negative rational number",
+                    "0",
+                    "1"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Identity Elements",
+                question: "If \\(x + 0 = 0 + x = x\\), which is a rational number, then 0 is called:",
+                options: [
+                    "Identity for addition of rational numbers",
+                    "Additive inverse of \\(x\\)",
+                    "Multiplicative inverse of \\(x\\)",
+                    "Reciprocal of \\(x\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "To get the product 1, we should multiply \\(\\frac{8}{21}\\) by:",
+                options: [
+                    "\\(\\frac{8}{21}\\)",
+                    "\\(\\frac{-8}{21}\\)",
+                    "\\(\\frac{21}{8}\\)",
+                    "\\(\\frac{-21}{8}\\)"
+                ],
+                correct: 2
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "\\(-(-x)\\) is the same as:",
+                options: [
+                    "\\(-x\\)",
+                    "\\(x\\)",
+                    "\\(\\frac{1}{x}\\)",
+                    "\\(\\frac{-1}{x}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "The multiplicative inverse of \\(-1 \\frac{1}{7}\\) is:",
+                options: [
+                    "\\(\\frac{8}{7}\\)",
+                    "\\(\\frac{-8}{7}\\)",
+                    "\\(\\frac{7}{8}\\)",
+                    "\\(\\frac{7}{-8}\\)"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Identity Elements",
+                question: "If \\(x\\) be any rational number, then \\(x + 0\\) is equal to:",
+                options: ["\\(x\\)", "0", "\\(-x\\)", "Not defined"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of 1 is:",
+                options: ["1", "-1", "0", "Not defined"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of -1 is:",
+                options: ["1", "-1", "0", "Not defined"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of 0 is:",
+                options: ["1", "-1", "0", "Not defined"],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of any rational number \\(\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are integers and \\(q \\neq 0\\), is:",
+                options: [
+                    "\\(\\frac{p}{q}\\)",
+                    "1",
+                    "0",
+                    "\\(\\frac{q}{p}\\)"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "If \\(y\\) be the reciprocal of rational number \\(x\\), then the reciprocal of \\(y\\) will be:",
+                options: ["\\(x\\)", "\\(y\\)", "\\(\\frac{x}{y}\\)", "\\(\\frac{y}{x}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of \\(\\frac{-3}{8} \\times \\left(\\frac{-7}{13}\\right)\\) is:",
+                options: [
+                    "\\(\\frac{104}{21}\\)",
+                    "\\(\\frac{-104}{21}\\)",
+                    "\\(\\frac{21}{104}\\)",
+                    "\\(\\frac{-21}{104}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Distributive Property",
+                question: "Which of the following is an example of the distributive property of multiplication over addition for rational numbers?",
+                options: [
+                    "\\(-\\frac{1}{4} \\times \\left\\{\\frac{2}{3} + \\left(\\frac{-4}{7}\\right)\\right\\} = \\left[-\\frac{1}{4} \\times \\frac{2}{3}\\right] + \\left[-\\frac{1}{4} \\times \\left(\\frac{-4}{7}\\right)\\right]\\)",
+                    "\\(-\\frac{1}{4} \\times \\left\\{\\frac{2}{3} + \\left(\\frac{-4}{7}\\right)\\right\\} = \\left[\\frac{1}{4} \\times \\frac{2}{3}\\right] - \\left(\\frac{-4}{7}\\right)\\)",
+                    "\\(-\\frac{1}{4} \\times \\left\\{\\frac{2}{3} + \\left(\\frac{-4}{7}\\right)\\right\\} = \\frac{2}{3} + \\left(-\\frac{1}{4}\\right) \\times \\frac{-4}{7}\\)",
+                    "\\(-\\frac{1}{4} \\times \\left\\{\\frac{2}{3} + \\left(\\frac{-4}{7}\\right)\\right\\} = \\left\\{\\frac{2}{3} + \\left(\\frac{-4}{7}\\right)\\right\\} - \\frac{1}{4}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "Between two given rational numbers, we can find:",
+                options: [
+                    "One and only one rational number",
+                    "Only two rational numbers",
+                    "Only ten rational numbers",
+                    "Infinitely many rational numbers"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "\\(\\frac{x + y}{2}\\) is a rational number:",
+                options: [
+                    "Between \\(x\\) and \\(y\\)",
+                    "Less than \\(x\\) and \\(y\\) both",
+                    "Greater than \\(x\\) and \\(y\\) both",
+                    "Less than \\(x\\) but greater than \\(y\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "Which of the following statements is always true?",
+                options: [
+                    "\\(\\frac{x - y}{2}\\) is a rational number between \\(x\\) and \\(y\\)",
+                    "\\(\\frac{x + y}{2}\\) is a rational number between \\(x\\) and \\(y\\)",
+                    "\\(\\frac{x \\times y}{2}\\) is a rational number between \\(x\\) and \\(y\\)",
+                    "\\(\\frac{x + y}{2}\\) is a rational number between \\(x\\) and \\(y\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Equivalent Forms",
+                question: "The equivalent of \\(\\frac{5}{7}\\), whose numerator is 45, is:",
+                options: [
+                    "\\(\\frac{45}{63}\\)",
+                    "\\(\\frac{45}{7}\\)",
+                    "\\(\\frac{45}{56}\\)",
+                    "\\(\\frac{45}{49}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Equivalent Forms",
+                question: "The equivalent rational number of \\(\\frac{7}{9}\\), whose denominator is 45, is:",
+                options: [
+                    "\\(\\frac{35}{45}\\)",
+                    "\\(\\frac{7}{45}\\)",
+                    "\\(\\frac{7}{9}\\)",
+                    "\\(\\frac{45}{7}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Comparison",
+                question: "Between the numbers \\(\\frac{15}{20}\\) and \\(\\frac{35}{40}\\), the greater number is:",
+                options: [
+                    "\\(\\frac{15}{20}\\)",
+                    "\\(\\frac{35}{40}\\)",
+                    "Both are equal",
+                    "None of these"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of a positive rational number is:",
+                options: ["Positive", "Negative", "Zero", "Not defined"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of a negative rational number is:",
+                options: ["Positive", "Negative", "Zero", "Not defined"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "Zero has _______ reciprocal.",
+                options: ["Positive", "Negative", "No", "One"],
+                correct: 2
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The numbers _______ and _______ are their own reciprocal.",
+                options: ["1, -1", "1, 0", "0, -1", "1, 2"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "If \\(y\\) is the reciprocal of \\(x\\), then the reciprocal of \\(y^2\\) in terms of \\(x\\) will be:",
+                options: [
+                    "\\(x^2\\)",
+                    "\\(x\\)",
+                    "\\(\\frac{1}{x^2}\\)",
+                    "\\(\\frac{1}{x}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of \\(\\frac{2}{5} \\times \\left(\\frac{-4}{9}\\right)\\) is:",
+                options: [
+                    "\\(\\frac{90}{8}\\)",
+                    "\\(\\frac{-90}{8}\\)",
+                    "\\(\\frac{8}{90}\\)",
+                    "\\(\\frac{-8}{90}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "\\((213 \\times 657)^{-1} = 213^{-1} \\times\\):",
+                options: [
+                    "657",
+                    "\\(657^{-1}\\)",
+                    "\\(657^2\\)",
+                    "\\(657^{-2}\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of 1 is:",
+                options: ["1", "-1", "0", "Not defined"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Distributive Property",
+                question: "For rational numbers \\(\\frac{a}{b}\\), \\(\\frac{c}{d}\\), and \\(\\frac{e}{f}\\), we have \\(\\frac{a}{b} \\times \\left(\\frac{c}{d} + \\frac{e}{f}\\right) =\\) _______ + _______.",
+                options: [
+                    "\\(\\frac{a}{b} \\times \\frac{c}{d}\\), \\(\\frac{a}{b} \\times \\frac{e}{f}\\)",
+                    "\\(\\frac{c}{d} \\times \\frac{a}{b}\\), \\(\\frac{e}{f} \\times \\frac{a}{b}\\)",
+                    "\\(\\frac{a}{b} \\times \\frac{e}{f}\\), \\(\\frac{a}{b} \\times \\frac{c}{d}\\)",
+                    "\\(\\frac{c}{d} \\times \\frac{e}{f}\\), \\(\\frac{a}{b} \\times \\frac{e}{f}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Comparison",
+                question: "\\(\\frac{-5}{7}\\) is _______ than -3.",
+                options: ["Greater", "Less", "Equal", "Not comparable"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "There are _______ rational numbers between any two rational numbers.",
+                options: ["One", "Two", "Infinitely many", "None"],
+                correct: 2
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational numbers \\(\\frac{1}{3}\\) and \\(\\frac{-1}{3}\\) are on the _______ sides of zero on the number line.",
+                options: ["Same", "Opposite", "Left", "Right"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of a negative rational number is always a _______ rational number.",
+                options: ["Positive", "Negative", "Zero", "Not defined"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Properties",
+                question: "Rational numbers can be added or multiplied in any _______.",
+                options: ["Sequence", "Order", "Manner", "Way"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of \\(\\frac{-5}{7}\\) is:",
+                options: [
+                    "\\(\\frac{5}{7}\\)",
+                    "\\(\\frac{-5}{7}\\)",
+                    "\\(\\frac{7}{5}\\)",
+                    "\\(\\frac{-7}{5}\\)"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "The multiplicative inverse of \\(\\frac{4}{3}\\) is:",
+                options: [
+                    "\\(\\frac{3}{4}\\)",
+                    "\\(\\frac{-3}{4}\\)",
+                    "\\(\\frac{4}{3}\\)",
+                   "\\(\\frac{-4}{3}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Decimal Form",
+                question: "The rational number 10.11 in the form \\(\\frac{p}{q}\\) is:",
+                options: [
+                    "\\(\\frac{1011}{100}\\)",
+                    "\\(\\frac{1011}{10}\\)",
+                    "\\(\\frac{1011}{1}\\)",
+                    "\\(\\frac{11}{10}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Distributive Property",
+                question: "\\(\\frac{1}{5} \\times \\left[\\frac{2}{7} + \\frac{3}{8}\\right] = \\left[\\frac{1}{5} \\times \\frac{2}{7}\\right] +\\):",
+                options: [
+                    "\\(\\frac{1}{5} \\times \\frac{3}{8}\\)",
+                    "\\(\\frac{3}{8} \\times \\frac{1}{5}\\)",
+                    "\\(\\frac{1}{5} \\times \\frac{8}{3}\\)",
+                    "\\(\\frac{8}{3} \\times \\frac{1}{5}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "The two rational numbers lying between -2 and -5 with denominator 1 are:",
+                options: ["-3, -4", "-1, -3", "-4, -6", "-2, -3"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "If \\(\\frac{x}{y}\\) is a rational number, then \\(y\\) is always a whole number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "If \\(\\frac{p}{q}\\) is a rational number, then \\(p\\) cannot be equal to zero.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "If \\(\\frac{r}{s}\\) is a rational number, then \\(s\\) cannot be equal to zero.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "\\(\\frac{5}{6}\\) lies between \\(\\frac{2}{3}\\) and 1.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "\\(\\frac{5}{10}\\) lies between \\(\\frac{1}{2}\\) and 1.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "\\(\\frac{-7}{2}\\) lies between -3 and -4.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "\\(\\frac{9}{6}\\) lies between 1 and 2.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "If \\(a \\neq 0\\), the multiplicative inverse of \\(\\frac{a}{b}\\) is \\(\\frac{b}{a}\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Multiplicative Inverse",
+                question: "The multiplicative inverse of \\(\\frac{-3}{5}\\) is \\(\\frac{5}{3}\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Additive Inverse",
+                question: "The additive inverse of \\(\\frac{1}{2}\\) is -2.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Additive Inverse",
+                question: "If \\(\\frac{x}{y}\\) is the additive inverse of \\(\\frac{c}{d}\\), then \\(\\frac{x}{y} + \\frac{c}{d} = 0\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Identity Elements",
+                question: "For every rational number \\(x\\), \\(x + 1 = x\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Additive Inverse",
+                question: "If \\(\\frac{x}{y}\\) is the additive inverse of \\(\\frac{c}{d}\\), then \\(\\frac{x}{y} - \\frac{c}{d} = 0\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of a non-zero rational number \\(\\frac{q}{p}\\) is the rational number \\(\\frac{q}{p}\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Additive Inverse",
+                question: "If \\(x + y = 0\\), then \\(-y\\) is known as the negative of \\(x\\), where \\(x\\) and \\(y\\) are rational numbers.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of the negative of any rational number is the number itself.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of 0 does not exist.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of 1 is 1 itself.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Commutative Property",
+                question: "For all rational numbers \\(x\\) and \\(y\\), \\(x - y = y - x\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Commutative Property",
+                question: "For all rational numbers \\(x\\) and \\(y\\), \\(x \\times y = y \\times x\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Multiplication with Zero",
+                question: "For every rational number \\(x\\), \\(x \\times 0 = x\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Distributive Property",
+                question: "For every rational number \\(x\\), \\(y\\), and \\(z\\), \\(x + (y \\times z) = (x + y) \\times (x + z)\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Distributive Property",
+                question: "For all rational numbers \\(a\\), \\(b\\), and \\(c\\), \\(a(b + c) = ab + bc\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "1 is the only number which is its own reciprocal.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "-1 is not the reciprocal of any rational number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "For any rational number \\(x\\), \\(x + (-1) = -x\\).",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "For rational numbers \\(x\\) and \\(y\\), if \\(x < y\\), then \\(x - y\\) is a positive rational number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "If \\(x\\) and \\(y\\) are negative rational numbers, then so is \\(x + y\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "Between any two rational numbers, there are exactly ten rational numbers.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Closure Property",
+                question: "Rational numbers are closed under addition and multiplication but not under subtraction.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Commutative Property",
+                question: "Subtraction of rational numbers is commutative.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Comparison",
+                question: "\\(-\\frac{3}{4}\\) is smaller than -2.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "0 is a rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "All positive rational numbers lie between 0 and 1000.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Real World",
+                question: "The population of India in 2004-05 is a rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Between Two Numbers",
+                question: "There are countless rational numbers between \\(\\frac{5}{6}\\) and \\(\\frac{8}{9}\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Reciprocal",
+                question: "The reciprocal of \\(x^{-1}\\) is \\(\\frac{1}{x}\\).",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational number \\(\\frac{57}{23}\\) lies to the left of zero on the number line.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational number \\(\\frac{7}{-4}\\) lies to the right of zero on the number line.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational number \\(\\frac{-8}{-3}\\) lies neither to the right nor to the left of zero on the number line.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational numbers \\(\\frac{1}{2}\\) and -1 are on the opposite sides of zero on the number line.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "Every fraction is a rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Definition",
+                question: "Every integer is a rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational numbers can be represented on the number line.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Negation",
+                question: "The negative of a negative rational number is a positive rational number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Operations",
+                question: "If \\(x\\) and \\(y\\) are two rational numbers such that \\(x > y\\), then \\(x - y\\) is always a positive rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Comparison",
+                question: "0 is the smallest rational number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Number System",
+                question: "Every whole number is an integer.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Number System",
+                question: "Every whole number is a rational number.",
+                options: ["True", "False"],
+                correct: 0
+            },
+            {
+                topic: "Rational Numbers - Number System",
+                question: "0 is a whole number but it is not a rational number.",
+                options: ["True", "False"],
+                correct: 1
+            },
+            {
+                topic: "Rational Numbers - Number Line",
+                question: "The rational numbers \\(\\frac{1}{2}\\) and \\(-\\frac{5}{2}\\) are on the opposite sides of 0 on the number line.",
+                options: ["True", "False"],
+                 correct: 0
+            },
+            {
+                topic: "Rational Numbers - Commutative Property",
+                question: "Rational numbers can be added (or multiplied) in any order.",
+                options: ["True", "False"],
+                correct: 0
+            }
+        ];
+
+        let timeLeft = 120 * 60;
+        let userAnswers = new Array(questions.length).fill(null);
+
+        function renderQuestions() {
+            const container = document.getElementById('questionsContainer');
+            questions.forEach((q, i) => {
+                const div = document.createElement('div');
+                div.className = 'question';
+                div.innerHTML = `
+                    <div class="question-text">
+                        <span style="background:#4A6491; color:white; padding:2px 8px; border-radius:50%; margin-right:10px">${i+1}</span>
+                        ${q.question}
+                    </div>
+                    <div class="options">
+                        ${q.options.map((opt, oi) => `
+                            <div class="option" onclick="selectOption(${i}, ${oi}, this)">
+                                ${String.fromCharCode(65+oi)}) ${opt}
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+            if (window.MathJax) MathJax.typeset();
+        }
+
+        function selectOption(qi, oi, el) {
+            const opts = el.parentElement.querySelectorAll('.option');
+            opts.forEach(o => o.classList.remove('selected'));
+            el.classList.add('selected');
+            userAnswers[qi] = oi;
+        }
+
+        function startTimer() {
+            const timerEl = document.getElementById('timer');
+            const interval = setInterval(() => {
+                timeLeft--;
+                let m = Math.floor(timeLeft/60), s = timeLeft%60;
+                timerEl.textContent = `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+                if (timeLeft <= 0) { clearInterval(interval); submitTest(); }
+            }, 1000);
+        }
+
+        function submitTest() {
+            let score = 0;
+            let incorrectQs = [];
+            
+            questions.forEach((q, i) => { 
+                if(userAnswers[i] === q.correct) {
+                    score++; 
+                } else {
+                    incorrectQs.push(i+1);
+                }
+            });
+            
+            document.getElementById('resultSection').style.display = 'block';
+            document.getElementById('answerKey').style.display = 'block';
+            document.getElementById('scoreDisplay').textContent = `${score} / 99`;
+            
+            const percentage = ((score / 99) * 100).toFixed(2);
+            let feedback = "";
+            
+            if (percentage >= 90) {
+                feedback = "<p style='color:#2E7D32; text-align:center; font-weight:bold;'><i class='fas fa-trophy'></i> Excellent! You have mastered Rational Numbers!</p>";
+            } else if (percentage >= 70) {
+                feedback = "<p style='color:#388E3C; text-align:center; font-weight:bold;'><i class='fas fa-star'></i> Good job! You have a good understanding of Rational Numbers.</p>";
+            } else if (percentage >= 50) {
+                feedback = "<p style='color:#F57C00; text-align:center; font-weight:bold;'><i class='fas fa-check-circle'></i> Satisfactory! Review the concepts you got wrong.</p>";
+            } else {
+                feedback = "<p style='color:#D32F2F; text-align:center; font-weight:bold;'><i class='fas fa-book'></i> Needs Improvement! Please study Rational Numbers again.</p>";
+            }
+            
+            document.getElementById('feedback').innerHTML = feedback;
+            
+            if(incorrectQs.length > 0) {
+                document.getElementById('incorrectQuestions').style.display = 'block';
+                document.getElementById('incorrectList').innerHTML = `
+                    <p><strong>Total Incorrect:</strong> ${incorrectQs.length} questions</p>
+                    <p><strong>Question Numbers:</strong> ${incorrectQs.join(', ')}</p>
+                    <p><strong>Percentage:</strong> ${percentage}%</p>
+                `;
+            }
+            
+            const keyGrid = document.getElementById('keyGrid');
+            keyGrid.innerHTML = '';
+            questions.forEach((q, i) => {
+                keyGrid.innerHTML += `<div class="key-item">Q${i+1}: ${String.fromCharCode(65+q.correct)}</div>`;
+            });
+
+            const name = document.getElementById('studentName').value || "Student";
+            const roll = document.getElementById('rollNumber').value || "N/A";
+
+            const msg = `*INTEGRAL SCHOOL PAHLAM SB PUR SAHARSA*\n\n*Mathematics Practice Test Result - Rational Numbers (Class 8)*\n\n*Student:* ${name}\n*Roll No:* ${roll}\n*Score:* ${score}/99\n*Percentage:* ${percentage}%\n*Incorrect Questions:* ${incorrectQs.length > 0 ? incorrectQs.join(', ') : 'None'}\n*Teacher's Feedback:* ${feedback.replace(/<[^>]*>/g, '')}\n\n────────────────────\n*From:* Md Seraj Ahmad (TGT Math Teacher ISLAMIA +2 High School Simri Bakhtiyarpur Saharsa)\n\n*Email:* seraj52.sab@gmail.com\n*Mobile:* 9576739852\n────────────────────\nFor any queries, please contact directly.`;
+
+            const waUrl = `https://wa.me/9576739852?text=${encodeURIComponent(msg)}`;
+            document.getElementById('whatsappNotification').style.display = 'block';
+            document.getElementById('whatsappMessage').innerHTML = `<a href="${waUrl}" target="_blank" style="color:white; text-decoration:underline; font-weight:bold;">Click here to send result to Teacher via WhatsApp</a>`;
+            
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+
+        window.onload = () => { 
+            renderQuestions(); 
+            startTimer(); 
+            document.getElementById('submitBtn').onclick = submitTest; 
+        };
+    </script>
+</body>
+</html>
